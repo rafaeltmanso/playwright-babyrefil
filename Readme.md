@@ -1,4 +1,4 @@
-# 🎭 Playwright Pytest Boilerplate
+# 🎭 Playwright Pytest Suite 
 
 [![Python Version](https://img.shields.io/badge/Python-3.11%2B-blue?style=flat-square&logo=python)](https://www.python.org/)
 [![Playwright](https://img.shields.io/badge/Playwright-1.40%2B-45b16c?style=flat-square&logo=playwright)](https://playwright.dev/)
@@ -6,7 +6,7 @@
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
 
-A production-ready, professional E2E test automation framework built with **Playwright** and **Pytest**. Includes best practices, proper fixtures, and a complete test suite for subscription flows.
+A production-ready, professional E2E test automation framework built with **Playwright** and **Pytest**. Includes best practices, proper fixtures, and a complete test suite for the web application Babyrefil.
 
 ## 📋 Table of Contents
 
